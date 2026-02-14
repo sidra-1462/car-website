@@ -1,0 +1,124 @@
+body{
+    overflow-x:hidden;
+}
+
+
+.navbar:hover{
+    transition: all 1s;
+    cursor: pointer;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   text-shadow: 7px 3px 5px rgb(151, 151, 151);
+}
+
+.box{
+box-shadow: 5px 5px 5px rgb(0, 0, 0);
+position: fixed;
+}
+.name{
+    box-shadow: 4px 5px 4px hwb(60 94% 5%);
+    border-radius: 90%;
+    cursor: pointer;
+}
+.name:hover{
+transition: all 2s;
+font-size: 25px;
+}
+.Ferrari{
+    width: 590px;
+    transition: all 5s;
+}
+.Ferrari:hover{
+     width:600px;
+     cursor: pointer;
+     height:500px;
+     transform: scale(1.4);
+    
+}
+.start:hover{
+ background-color: rgb(250, 235, 12);
+ color: black;
+ font-weight: bold;
+  box-shadow: 4px 4px 4px hwb(60 50% 0%);
+  border: 1px rgb(11, 8, 8) solid;
+  cursor: pointer;
+  
+}
+.explore:hover{
+    background-color: rgb(255, 58, 100);
+ color: black;
+ font-weight: bold;
+ cursor: pointer;
+  box-shadow: 4px 4px 4px hwb(355 47% 19%);
+  border: 1px rgb(11, 8, 8) solid;
+
+  
+}
+.border{
+   width:270px;
+height: 200px;
+margin-left: 24px;
+   
+}
+.border:hover{
+ border-color: rgb(205, 35, 35);
+cursor: pointer;
+width:270px;
+transition: all 1s;
+box-shadow: 2px 2px 3px rgb(247, 235, 71);
+height: 200px;
+
+}
+.button:hover{
+border: 2px rgb(223, 227, 219) solid;
+font-weight: bold;
+box-shadow: 2px 2px 3px gold;
+cursor: pointer;
+}
+.heart:hover{
+color: gold;
+background-color: red;
+box-shadow: 2px 2px 3px gold;
+border: 2px rgb(223, 227, 219) solid;
+cursor: pointer;
+}
+.font:hover{
+   font-family: "Oi", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 3px 5px goldenrod;
+  cursor: pointer;
+}
+.rider:hover{
+ font-family: "Oi", serif;
+  font-weight: 400;
+  cursor: pointer;
+  font-style: normal;
+  text-shadow: 2px 3px 5px goldenrod;
+}
+.detail{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+margin-bottom: 80px;
+margin-left: 290px;
+}
+.paragraph{
+font-weight: bold;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-shadow: 1px 2px 2px goldenrod;
+}
+.bord{
+    box-shadow: 1px 2px 2px rgb(30, 10, 10);
+}
+.margin:hover{
+height: 40px;
+    width: 190px;
+}
+.margin{
+height: 40px;
+    width: 190px;
+}
+.luxury:hover{
+    width: 1000px;
+
+}
